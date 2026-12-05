@@ -1,0 +1,1 @@
+The code, data and summary report are stored in the individual project folder. The rough work folder is a personal documentation of all the stuff I was trying to do while figuring out what I want to focus on so it is not part of the deliverables for this project 
